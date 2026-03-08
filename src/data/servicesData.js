@@ -1,0 +1,258 @@
+export const servicesData = [
+    {
+        id: 1,
+        title: "Professional Electrical Services",
+        description: "Complete electrical solutions for your home and office. Expert electricians for all types of electrical work including wiring, fixture installation, and repairs.",
+        price: 500,
+        category: "Electrician",
+        image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=400",
+        rating: 4.8,
+        provider: "Rajesh Kumar",
+        location: "Mumbai",
+        experience: "8 years"
+    },
+    {
+        id: 2,
+        title: "Expert Plumbing Services",
+        description: "24/7 plumbing services for leak repairs, pipe installation, bathroom fittings, and drainage cleaning. Emergency services available.",
+        price: 400,
+        category: "Plumber",
+        image: "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=400",
+        rating: 4.7,
+        provider: "Suresh Yadav",
+        location: "Delhi",
+        experience: "6 years"
+    },
+    {
+        id: 3,
+        title: "Professional Carpentry Work",
+        description: "Custom furniture making, repair, and woodwork services. Specialized in modular kitchen, wardrobes, and wooden flooring.",
+        price: 550,
+        category: "Carpenter",
+        image: "https://images.unsplash.com/photo-1617529497471-9218633199c0?w=400",
+        rating: 4.9,
+        provider: "David Joseph",
+        location: "Bangalore",
+        experience: "7 years"
+    },
+    {
+        id: 4,
+        title: "Expert Mason & Construction",
+        description: "Skilled mason for construction, renovation, tiling, plastering, and waterproofing work. Quality work guaranteed.",
+        price: 600,
+        category: "Mason",
+        image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=400",
+        rating: 4.6,
+        provider: "Mohammad Ali",
+        location: "Chennai",
+        experience: "12 years"
+    },
+    {
+        id: 5,
+        title: "Professional Painting Services",
+        description: "Interior and exterior painting with premium quality finishes. Waterproofing, texture painting, and wall art services.",
+        price: 450,
+        category: "Painter",
+        image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400",
+        rating: 4.5,
+        provider: "Amit Sharma",
+        location: "Pune",
+        experience: "5 years"
+    },
+    {
+        id: 6,
+        title: "AC Repair & Service",
+        description: "Complete AC repair, gas filling, and maintenance for all brands. Split AC, window AC, and centralized systems.",
+        price: 400,
+        category: "AC Repair",
+        image: "https://images.unsplash.com/photo-1631700611307-37dbcb89ef7e?w=400",
+        rating: 4.8,
+        provider: "Vikram Singh",
+        location: "Mumbai",
+        experience: "6 years"
+    },
+    {
+        id: 7,
+        title: "CCTV Installation & Security",
+        description: "CCTV camera installation, networking, and security system setup. IP cameras, DVR/NVR setup, remote monitoring.",
+        price: 800,
+        category: "CCTV",
+        image: "https://images.unsplash.com/photo-1557324264-c21d7e7a5bc3?w=400",
+        rating: 4.7,
+        provider: "Rahul Mehta",
+        location: "Delhi",
+        experience: "4 years"
+    },
+    {
+        id: 8,
+        title: "House Shifting & Packers",
+        description: "Complete shifting services with packing, loading, transportation, and unpacking. Office and vehicle shifting.",
+        price: 2000,
+        category: "Shifting",
+        image: "https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=400",
+        rating: 4.4,
+        provider: "Shifting Masters",
+        location: "Bangalore",
+        experience: "10 years"
+    },
+    {
+        id: 9,
+        title: "Professional Cleaning Services",
+        description: "Deep cleaning for homes and offices. Carpet cleaning, sofa cleaning, and sanitization services.",
+        price: 350,
+        category: "Cleaning",
+        image: "https://images.unsplash.com/photo-1527515637462-cff94ee56f42?w=400",
+        rating: 4.6,
+        provider: "Clean Solutions",
+        location: "Hyderabad",
+        experience: "4 years"
+    },
+    {
+        id: 10,
+        title: "Gardening & Landscaping",
+        description: "Professional gardening services, lawn maintenance, plant care, and landscaping design.",
+        price: 450,
+        category: "Gardening",
+        image: "https://images.unsplash.com/photo-1622384146453-111f664d8c5a?w=400",
+        rating: 4.7,
+        provider: "Green Thumb",
+        location: "Pune",
+        experience: "6 years"
+    },
+    {
+        id: 11,
+        title: "Pest Control Services",
+        description: "Complete pest control for homes and offices. Cockroach, termite, mosquito, and rodent control.",
+        price: 300,
+        category: "Pest Control",
+        image: "https://images.unsplash.com/photo-1584433144859-1fc3ab64a957?w=400",
+        rating: 4.5,
+        provider: "Pest Free",
+        location: "Mumbai",
+        experience: "5 years"
+    },
+    {
+        id: 12,
+        title: "Home Automation Setup",
+        description: "Smart home installation including lighting control, security systems, and automation.",
+        price: 1000,
+        category: "Smart Home",
+        image: "https://images.unsplash.com/photo-1558002038-1055907df827?w=400",
+        rating: 4.9,
+        provider: "Tech Solutions",
+        location: "Bangalore",
+        experience: "3 years"
+    },
+    {
+        id: 13,
+        title: "Roof Repair & Waterproofing",
+        description: "Expert roof repair, leak fixing, and waterproofing solutions for all types of roofs.",
+        price: 700,
+        category: "Roofing",
+        image: "https://images.unsplash.com/photo-1632548264822-44a7b2210bce?w=400",
+        rating: 4.6,
+        provider: "Roof Masters",
+        location: "Delhi",
+        experience: "8 years"
+    },
+    {
+        id: 14,
+        title: "Floor Polishing & Maintenance",
+        description: "Professional floor polishing, waxing, and maintenance for marble, granite, and wooden floors.",
+        price: 400,
+        category: "Flooring",
+        image: "https://images.unsplash.com/photo-1581852017105-b9e8b1c2d7f8?w=400",
+        rating: 4.5,
+        provider: "Floor Care",
+        location: "Chennai",
+        experience: "6 years"
+    },
+    {
+        id: 15,
+        title: "Window & Glass Repair",
+        description: "Window repair, glass replacement, and aluminum fabrication services.",
+        price: 350,
+        category: "Glass Work",
+        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400",
+        rating: 4.4,
+        provider: "Glass Masters",
+        location: "Mumbai",
+        experience: "5 years"
+    },
+    {
+        id: 16,
+        title: "Furniture Assembly Service",
+        description: "Professional assembly for all types of furniture including wardrobes, beds, and office furniture.",
+        price: 300,
+        category: "Furniture",
+        image: "https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=400",
+        rating: 4.7,
+        provider: "Assembly Pros",
+        location: "Bangalore",
+        experience: "3 years"
+    },
+    {
+        id: 17,
+        title: "Appliance Repair",
+        description: "Repair services for washing machines, refrigerators, microwaves, and other home appliances.",
+        price: 400,
+        category: "Appliance",
+        image: "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?w=400",
+        rating: 4.6,
+        provider: "Appliance Care",
+        location: "Pune",
+        experience: "7 years"
+    },
+    {
+        id: 18,
+        title: "Car Wash & Detailing",
+        description: "Professional car wash, polishing, and detailing services at your doorstep.",
+        price: 500,
+        category: "Car Wash",
+        image: "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=400",
+        rating: 4.8,
+        provider: "Auto Care",
+        location: "Mumbai",
+        experience: "4 years"
+    },
+    {
+        id: 19,
+        title: "Pool Cleaning & Maintenance",
+        description: "Swimming pool cleaning, chemical treatment, and maintenance services.",
+        price: 600,
+        category: "Pool Care",
+        image: "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=400",
+        rating: 4.7,
+        provider: "Pool Masters",
+        location: "Goa",
+        experience: "6 years"
+    },
+    {
+        id: 20,
+        title: "Solar Panel Installation",
+        description: "Solar panel installation, maintenance, and repair services for homes and businesses.",
+        price: 1500,
+        category: "Solar",
+        image: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400",
+        rating: 4.9,
+        provider: "Solar Solutions",
+        location: "Rajasthan",
+        experience: "5 years"
+    }
+]
+
+// Generate 30 more services with similar pattern
+for (let i = 21; i <= 50; i++) {
+    servicesData.push({
+        id: i,
+        title: `Professional Service ${i}`,
+        description: `High-quality professional service with experienced providers. Satisfaction guaranteed.`,
+        price: 300 + Math.floor(Math.random() * 700),
+        category: ["Electrician", "Plumber", "Carpenter", "Mason", "Painter"][Math.floor(Math.random() * 5)],
+        image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=400",
+        rating: 4 + Math.random(),
+        provider: `Provider ${i}`,
+        location: ["Mumbai", "Delhi", "Bangalore", "Chennai", "Pune"][Math.floor(Math.random() * 5)],
+        experience: `${Math.floor(Math.random() * 10) + 1} years`
+    })
+}
